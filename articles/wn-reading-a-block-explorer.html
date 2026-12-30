@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Read a Block Explorer — Status, Confirmations and Internal Transactions — Web3 Chain News</title>
+<meta name="description" content="A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up…">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Web3 Chain News">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to Read a Block Explorer — Status, Confirmations and Internal Transactions — Web3 Chain News">
+<meta property="og:description" content="A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up…">
+<meta property="og:url" content="https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Read a Block Explorer — Status, Confirmations and Internal Transactions — Web3 Chain News">
+<meta name="twitter:description" content="A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up…">
+<meta name="google-site-verification" content="nI6Y41ajfFB4yxgxfSoS1_y-zXlZExpaAFL_ACVQnuE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='7'%20fill='%231d4ed8'/%3E%3Ctext%20x='16'%20y='21'%20font-size='12'%20font-family='Arial'%20font-weight='700'%20text-anchor='middle'%20fill='%23fff'%3EWN%3C/text%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="Web3 Chain News" href="../feed.xml">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="article:published_time" content="2026-12-01T16:15:00+00:00">
+<meta property="article:section" content="Guides">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html#article", "headline": "How to Read a Block Explorer — Status, Confirmations and Internal Transactions", "description": "A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up…", "datePublished": "2026-12-01T16:15:00+00:00", "dateModified": "2026-12-01T16:15:00+00:00", "inLanguage": "en", "articleSection": "Guides", "url": "https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html"}, "author": {"@type": "Organization", "name": "Web3 Chain News Team"}, "publisher": {"@type": "Organization", "name": "Web3 Chain News", "url": "https://web3chainnews.github.io/"}, "isPartOf": {"@type": "Blog", "name": "Web3 Chain News", "url": "https://web3chainnews.github.io/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://web3chainnews.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "Archive", "item": "https://web3chainnews.github.io/archive.html"}, {"@type": "ListItem", "position": 3, "name": "How to Read a Block Explorer — Status, Confirmations and Internal Transactions", "item": "https://web3chainnews.github.io/articles/wn-reading-a-block-explorer.html"}]}]}</script>
+</head>
+<body class="t-portal">
+<header class="topbar"><div class="wrap topbar-in">
+<a class="brand" href="../index.html"><span class="brand-mark">WN</span><span class="brand-name">Web3 Chain News</span></a>
+<nav class="topnav"><a href="../index.html">Home</a><a href="../archive.html">Archive</a><a href="../about.html">About</a></nav></div></header>
+<div class="strip"><div class="wrap">Guides · Route lists · Multichain news</div></div><main class="wrap">
+<nav class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="../archive.html">Archive</a><span>/</span><span class="crumb-here">How to Read a Block Explorer — Status, Confirmations and Internal Transactions</span></nav>
+<article class="post">
+<header class="post-head"><span class="kicker">Guides</span>
+<h1>How to Read a Block Explorer — Status, Confirmations and Internal Transactions</h1>
+<p class="dek">A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up…</p>
+<div class="meta"><span>By Web3 Chain News Team</span><span class="dot">·</span><span>Dec 1, 2026</span><span class="dot">·</span><span>4 min read</span></div></header>
+<div class="post-body"><h1>How to Read a Block Explorer — Status, Confirmations and Internal Transactions</h1>
+<p>A block explorer is the closest thing crypto has to a receipt that anyone can inspect. It is also where people go to panic. A transfer looks stuck, a token does not show up, and the page is a wall of hashes that seems designed to confuse.</p>
+<p>It is less intimidating once you know which five things to look at. Here is how to read a transaction page without jumping to conclusions.</p>
+<h2>Start With the Header</h2>
+<p>Every explorer, whether it is <a href="https://etherscan.io/">Etherscan's Ethereum block explorer</a> or a rollup's own, puts the same basics near the top: the transaction hash, the sending address, the receiving address, the amount, the fee, the block number and the status. Read them in that order.</p>
+<p>The hash is the receipt number. Save it. It is what support teams, bridge interfaces and anyone helping you will ask for, and it is safe to share. Your seed phrase is not, so never paste that into a support chat or an explorer search bar.</p>
+<p>If the "to" address is a contract, the page will usually say so. That is normal for swaps, bridges and token transfers. It does not mean your funds went to a stranger.</p>
+<h2>Status Is Not a Mood</h2>
+<p>Status tells you what the chain decided. The labels vary, but the meanings are stable.</p>
+<p><strong>Pending</strong> means the transaction is broadcast and waiting to be included. It may be sitting in a mempool, or a relayer may not have picked it up yet. Check the nonce and the fee; a transaction priced too low can wait a long time.</p>
+<p><strong>Success</strong> means the chain executed it. It does not always mean the outcome you wanted. A swap can succeed and still give you less than you hoped, and <a href="https://onchainwire.github.io/articles/ow-explorer-success-balance-unchanged.html">Explorer Says Success, Balance Unchanged — Wrapped ETH and Internal Transactions</a> walks through why a balance can look wrong even on a successful transaction.</p>
+<p><strong>Failed</strong> means it was included but reverted. The fee is usually still spent, because the network did work. A failed bridge transaction is not a lost transaction; it is a paid attempt.</p>
+<p><strong>Dropped or replaced</strong> means another transaction with the same nonce took its place, or it never got picked up. Wallets sometimes show the original as pending while the replacement settles.</p>
+<h2>Confirmations Are a Depth, Not a Promise</h2>
+<p>A confirmation is one block on top of the block that included your transaction. The first one matters most. After that, the question is how expensive a rollback would be.</p>
+<p>Each chain sets its own rhythm. Some produce blocks every couple of seconds, some every twelve, and rollups have their own schedules. So "confirmed" on one network is not the same as on another. Exchanges and bridges each pick their own depth before crediting a deposit. A transaction that looks done to you can still be waiting for more confirmations on their side.</p>
+<p>L2s add a second layer of waiting. Your transaction can succeed on the rollup quickly, while its final settlement on Ethereum arrives later. That is why a withdrawal made through a canonical rollup bridge sits in a claim or challenge period even though the burn looked instant.</p>
+<h2>Internal Transactions Are Where Value Hides</h2>
+<p>Not every movement of ETH shows up as the main transaction. When a contract forwards ETH to you, or a router pays out midway, that transfer is an internal transaction: a call made by one contract to another.</p>
+<p>Explorers list these on a separate tab. If you sent ETH through a bridge or a smart contract and the main transaction shows value going to a contract, the internal transactions tab is where you see what happened next. A successful parent transaction with a failed internal call can mean partial execution, which is worth reading carefully.</p>
+<p>Token transfers are different again. When an ERC-20 token moves, the explorer usually shows it under a token transfers tab, driven by the contract's event logs. That is why a transaction can succeed and show zero ETH value while still moving a large token balance.</p>
+<h2>The 60-Second Debug Checklist</h2>
+<p>When something does not arrive, go through this in order.</p>
+<ol>
+<li>Confirm you are looking at the right network. A hash only exists on the chain that produced it.</li>
+<li>Check the status. Pending, failed and success need different responses.</li>
+<li>Look at the token transfers and internal transactions tabs, not just the main view.</li>
+<li>Check that the token's contract address matches the one you meant to receive.</li>
+<li>Copy the hash, the addresses and the block number before contacting anyone.</li>
+</ol>
+<p>Most "lost" transfers are display issues, failed contract calls or deposits waiting on confirmations. The explorer usually tells you which, as long as you know where to look. If a page asks you to connect a wallet or enter a seed phrase to "unlock" a transaction, close it and find the explorer through the network's official site.</p></div>
+<aside class="author-box"><strong>Web3 Chain News Team</strong><span>Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</span></aside>
+<section class="related"><h2>Related reading</h2><div class="rel-grid"><a class="rel-card" href="https://web3chainnews.github.io/articles/wn-stablecoins-different-chains.html"><span class="rel-src">Web3 Chain News</span><strong>Stablecoins on Different Chains — Native USDC, Bridged USDC and What Changes</strong><span class="rel-meta">Explainer · Dec 10, 2026</span></a>
+<a class="rel-card" href="https://web3chainnews.github.io/articles/wn-bridged-vs-native-tokens.html"><span class="rel-src">Web3 Chain News</span><strong>Bridged vs Native Tokens — Why You End Up With Two Versions of the Same Coin</strong><span class="rel-meta">Explainer · Nov 22, 2026</span></a>
+<a class="rel-card" href="https://onchainwire.github.io/articles/ow-explorer-success-balance-unchanged.html"><span class="rel-src">Onchain Wire</span><strong>Explorer Says Success, Balance Unchanged — Wrapped ETH and Internal Transactions</strong><span class="rel-meta">Troubleshooting · Dec 2, 2026</span></a></div></section>
+<p class="net-note">This desk is part of the <a href="#network">Crypto Bridge Desk network</a> — eight independent blogs covering bridges, routes and fees.</p>
+</article>
+</main>
+<footer class="site-footer" id="network"><div class="wrap">
+<div class="f-grid">
+<div class="f-about"><strong>Web3 Chain News</strong><p>Web3 Chain News publishes practical guides and roundups for people who move assets across chains: step-by-step walkthroughs, route options and checklists.</p></div>
+<div><h4>More from the network</h4><ul class="f-net"><li><a href="https://bridgebriefing.github.io/index.html">Bridge Briefing</a><span class="f-focus">Security &amp; Comparisons</span></li>
+<li><a href="https://onchainwire.github.io/index.html">Onchain Wire</a><span class="f-focus">Troubleshooting</span></li>
+<li><a href="https://cryptoroutehq.github.io/index.html">CryptoRoute</a><span class="f-focus">Routes &amp; Chains</span></li>
+<li><a href="https://bridgepulse.pages.dev/index.html">Bridge Pulse</a><span class="f-focus">Basics</span></li>
+<li><a href="https://ledgerlane-ehp.pages.dev/index.html">Ledger Lane</a><span class="f-focus">Fees &amp; Business</span></li>
+<li><a href="https://tokenroute.pages.dev/index.html">TokenRoute</a><span class="f-focus">Developers &amp; Product</span></li>
+<li><a href="https://blockbriefing.pages.dev/index.html">Block Briefing</a><span class="f-focus">Comparisons &amp; Timing</span></li></ul></div>
+<div><h4>Latest from the network</h4><ul class="f-pop"><li><a href="https://blockbriefing.pages.dev/articles/bl-l2-to-l2-faster.html">Why L2-to-L2 Can Be Faster Than L2-to-Ethereum</a></li>
+<li><a href="https://tokenroute.pages.dev/articles/tr-testing-bridge-flows.html">Testing Bridge Flows on Testnets — What Usually Breaks</a></li>
+<li><a href="https://ledgerlane-ehp.pages.dev/articles/ll-exiting-l2-costs-more.html">Why Exiting an L2 Costs More Than Entering It</a></li>
+<li><a href="https://bridgepulse.pages.dev/articles/bp-what-happens-mid-transfer.html">Lock-and-Mint or Burn-and-Release: What Happens to Your Tokens Mid-Transfer</a></li></ul></div>
+</div>
+<div class="f-bottom"><span>© 2026 Web3 Chain News · Independent crypto desk · Not financial advice.</span>
+<span><a href="../sitemap.xml">Sitemap</a> · <a href="../feed.xml">RSS</a> · <a href="../about.html">About</a></span></div>
+</div></footer>
+</body></html>
